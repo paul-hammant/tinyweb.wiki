@@ -42,7 +42,7 @@ public class SecureWebServer extends Tiny.WebServer {
 
         } catch (IOException | KeyManagementException | KeyStoreException | NoSuchAlgorithmException |
                  UnrecoverableKeyException | CertificateException e) {
-            throw new Tiny.ServerException("Failed to create WSS server."
+            throw new Tiny.ServerException("Failed to create HTTPS/WSS server."
                     + (passphrase.equals("changeit") ? " You should have changed the passphrase from " +
                     "changeit to the real passphrase)" : ""), e);
         }
